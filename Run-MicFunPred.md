@@ -1,5 +1,3 @@
-Running MicFunPred
-
 **Printing help message**
 
 MicFunPred provides a single command to run the whole pipeline (*MicFunPred_run_pipeline.py*)
@@ -39,4 +37,6 @@ Optional:
 MicFunPred requires abundance (tab separated) and sequence (FASTA format) file to run the prediction. You refer to test data under **test_data** directory. [test_counts.tsv](https://raw.githubusercontent.com/microDM/MicFunPred/master/test_data/test_counts.tsv) and [test.fasta](https://raw.githubusercontent.com/microDM/MicFunPred/master/test_data/test.fasta)
 
 **Example**
+```
 MicFunPred_run_pipeline.py -i test_data/test_counts.tsv -r test_data/test.fasta -o test_data/micfunpred_out --verbose
+```
