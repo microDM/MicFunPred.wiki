@@ -1,6 +1,6 @@
-MicFunPred creates several intermediate files which can be used by user in downstram analysis. 
-
 **File with description**
+
+MicFunPred creates several intermediate files which can be used by user in downstram analysis. This files will be further used to predict metagenomes.
 
 **File**|**Description**
 :-----:|:-----:

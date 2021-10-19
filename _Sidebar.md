@@ -11,7 +11,7 @@
 
 **Output files**
 * [Output directory](https://github.com/microDM/MicFunPred/wiki/Output-directory)
-* [Intermediate files](https://github.com/microDM/MicFunPred/wiki/Intermediate-files)
+* [Intermediate files](https://github.com/microDM/MicFunPred/wiki/Intermediary-files)
 * [CAZy metagenome](https://github.com/microDM/MicFunPred/wiki/CAZy-metagenome)
 * [COG metagenome](https://github.com/microDM/MicFunPred/wiki/COG-metagenome)
 * [KEGG metagenome](https://github.com/microDM/MicFunPred/wiki/KEGG-metagenome)
