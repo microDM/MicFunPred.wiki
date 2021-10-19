@@ -15,5 +15,6 @@
 * [CAZy metagenome](https://github.com/microDM/MicFunPred/wiki/CAZy-metagenome)
 * [COG metagenome](https://github.com/microDM/MicFunPred/wiki/COG-metagenome)
 * [KEGG metagenome](https://github.com/microDM/MicFunPred/wiki/KEGG-metagenome)
+* [MetaCyc metagenome](https://github.com/microDM/MicFunPred/wiki/MetaCyc-metagenome)
 * [Pfam metagneome](https://github.com/microDM/MicFunPred/wiki/Pfam-metagneome)
 * [TIGRFAM metagenome](https://github.com/microDM/MicFunPred/wiki/TIGRFAM-metagenome)
